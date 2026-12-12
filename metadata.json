@@ -1,0 +1,6 @@
+{
+  "name": "Incident Log Analyzer",
+  "description": "AI-powered incident investigation and log compression workspace for on-call SRE and DevOps engineers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
